@@ -1,0 +1,7 @@
+/Manifest.toml
+/.julia/
+/build/
+/doc/build/
+*.log
+*.out
+.DS_Store
